@@ -75,12 +75,3 @@ py -3.14 -m streamlit run app.py
 ```
 
 Keep the PowerShell window open while using the app. Open the local address Streamlit prints, usually `http://localhost:8501`.
-
-## Deploy on Streamlit Community Cloud
-
-1. Put `app.py`, `requirements.txt`, and this `README.md` in the root of a GitHub repository.
-2. Sign in to Streamlit Community Cloud with GitHub and grant it access to the repository.
-3. Create an app using that repository, its branch, and `app.py` as the app file.
-4. Select Python 3.14 in the deployment settings, then deploy.
-
-Depot names, capacities, and default prevailing products are built into the app, so `Depot.csv` is not required.
